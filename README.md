@@ -63,8 +63,6 @@ The screenshots below preserve the version I audited, since the live site may ha
 
 Want to see the full research, sketches, and decision-making behind this redesign?<br> Feel free to reach out. I’d be happy to walk you through it.
 
----
-
 ## Get in Touch
 
 [LinkedIn](https://www.linkedin.com/in/carlacardonam/) · [Email](mailto:c_ardona@hotmail.com)
