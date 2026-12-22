@@ -59,10 +59,12 @@ The screenshots below preserve the version I audited, since the live site may ha
 
 **[View the proposed redesign →](https://carlacardona.github.io/TheCloveClub/html/homepage.html)**
 
+## Process Book
+
+Want to see the full research, sketches, and decision-making behind this redesign?<br> Feel free to reach out. I’d be happy to walk you through it.
+
 ---
 
 ## Get in Touch
-
-Feel free to reach out if you'd like a closer look at my process ◡̈ ˚.
 
 [LinkedIn](https://www.linkedin.com/in/carlacardonam/) · [Email](mailto:c_ardona@hotmail.com)
