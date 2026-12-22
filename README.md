@@ -43,7 +43,9 @@ All of this keeps the restaurant's established identity.
 
 ## The Original Website
 
-The site at the time of the redesign:
+The site as it appeared in August 2026 
+([visit the current site](https://www.thecloveclub.com)). <br>
+The screenshots below preserve the version I audited, since the live site may have changed.
 
 <p align="center">
   <img src="media/og_homepage.png" alt="Original homepage: dark blue screen with the restaurant name centered" width="380">
